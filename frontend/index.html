@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cricket Performance Analytics</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- ── Sidebar ─────────────────────────────────────────── -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+      <span class="logo-icon">🏏</span>
+      <span class="logo-text">CricAnalytics</span>
+    </div>
+    <nav class="sidebar-nav">
+      <a class="nav-item active" data-section="overview"     href="#">📊 Overview</a>
+      <a class="nav-item"        data-section="players"      href="#">👤 Players</a>
+      <a class="nav-item"        data-section="comparison"   href="#">⚖️ Compare</a>
+      <a class="nav-item"        data-section="teams"        href="#">🛡 Teams</a>
+      <a class="nav-item"        data-section="matches"      href="#">📅 Matches</a>
+      <a class="nav-item"        data-section="venues"       href="#">🏟 Venues</a>
+      <a class="nav-item"        data-section="seasons"      href="#">📆 Seasons</a>
+      <a class="nav-item"        data-section="insights"     href="#">💡 Insights</a>
+    </nav>
+  </aside>
+
+  <!-- ── Main ────────────────────────────────────────────── -->
+  <main class="main-content">
+    <!-- Header -->
+    <header class="topbar">
+      <button class="sidebar-toggle" id="sidebarToggle">☰</button>
+      <h1 class="page-title" id="pageTitle">Overview</h1>
+      <div class="filter-bar" id="globalFilters">
+        <select id="filterSeason" class="filter-select">
+          <option value="">All Seasons</option>
+        </select>
+        <select id="filterTeam" class="filter-select">
+          <option value="">All Teams</option>
+        </select>
+      </div>
+    </header>
+
+    <!-- ── OVERVIEW ──────────────────────────────────────── -->
+    <section class="section active" id="sec-overview">
+      <!-- KPI Cards -->
+      <div class="kpi-grid">
+        <div class="kpi-card">
+          <span class="kpi-icon">📅</span>
+          <div><div class="kpi-value" id="kpiMatches">–</div><div class="kpi-label">Total Matches</div></div>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-icon">👤</span>
+          <div><div class="kpi-value" id="kpiPlayers">–</div><div class="kpi-label">Total Players</div></div>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-icon">🛡</span>
+          <div><div class="kpi-value" id="kpiTeams">–</div><div class="kpi-label">Teams</div></div>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-icon">🏏</span>
+          <div><div class="kpi-value" id="kpiRuns">–</div><div class="kpi-label">Total Runs</div></div>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-icon">🎯</span>
+          <div><div class="kpi-value" id="kpiWickets">–</div><div class="kpi-label">Total Wickets</div></div>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-icon">📆</span>
+          <div><div class="kpi-value" id="kpiSeasons">–</div><div class="kpi-label">Seasons</div></div>
+        </div>
+      </div>
+
+      <!-- Charts row 1 -->
+      <div class="chart-grid">
+        <div class="chart-card">
+          <h3>Top 10 Run Scorers</h3>
+          <canvas id="chartTopBatsmen"></canvas>
+        </div>
+        <div class="chart-card">
+          <h3>Top 10 Wicket Takers</h3>
+          <canvas id="chartTopBowlers"></canvas>
+        </div>
+      </div>
+
+      <!-- Charts row 2 -->
+      <div class="chart-grid">
+        <div class="chart-card">
+          <h3>Team Wins vs Losses</h3>
+          <canvas id="chartTeamWins"></canvas>
+        </div>
+        <div class="chart-card">
+          <h3>Win Percentage by Team</h3>
+          <canvas id="chartWinPct"></canvas>
+        </div>
+      </div>
+
+      <!-- Charts row 3 -->
+      <div class="chart-grid">
+        <div class="chart-card">
+          <h3>Season Trends – Runs &amp; Wickets</h3>
+          <canvas id="chartSeasonTrends"></canvas>
+        </div>
+        <div class="chart-card">
+          <h3>Toss vs Match Result</h3>
+          <canvas id="chartToss"></canvas>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── PLAYERS ────────────────────────────────────────── -->
+    <section class="section" id="sec-players">
+      <div class="section-filters">
+        <input  type="text"   id="playerSearch"    class="filter-input"  placeholder="Search player…" />
+        <select id="filterRole"    class="filter-select"><option value="">All Roles</option></select>
+        <select id="filterCountry" class="filter-select"><option value="">All Countries</option></select>
+      </div>
+
+      <!-- Scatter: average vs strike rate -->
+      <div class="chart-grid single">
+        <div class="chart-card tall">
+          <h3>Batting Average vs Strike Rate</h3>
+          <canvas id="chartBatScatter"></canvas>
+        </div>
+      </div>
+
+      <div class="table-card">
+        <h3>Player Statistics</h3>
+        <div class="table-wrap">
+          <table id="tablePlayerStats" class="data-table">
+            <thead>
+              <tr>
+                <th data-sort="player_name">Player</th>
+                <th data-sort="country">Country</th>
+                <th data-sort="role">Role</th>
+                <th data-sort="matches_played" class="num">M</th>
+                <th data-sort="total_runs"      class="num">Runs</th>
+                <th data-sort="batting_average" class="num">Avg</th>
+                <th data-sort="strike_rate"     class="num">SR</th>
+                <th data-sort="fifties"         class="num">50s</th>
+                <th data-sort="hundreds"        class="num">100s</th>
+                <th data-sort="total_wickets"   class="num">Wkts</th>
+                <th data-sort="bowling_average" class="num">Bowl Avg</th>
+                <th data-sort="economy_rate"    class="num">Eco</th>
+              </tr>
+            </thead>
+            <tbody id="playerTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── PLAYER COMPARISON ─────────────────────────────── -->
+    <section class="section" id="sec-comparison">
+      <div class="comparison-selectors">
+        <div class="comp-selector">
+          <label>Player 1</label>
+          <select id="compPlayer1" class="filter-select wide"></select>
+        </div>
+        <div class="comp-vs">VS</div>
+        <div class="comp-selector">
+          <label>Player 2</label>
+          <select id="compPlayer2" class="filter-select wide"></select>
+        </div>
+        <button id="btnCompare" class="btn-primary">Compare</button>
+      </div>
+
+      <div id="comparisonResult" class="hidden">
+        <div class="comp-cards" id="compCards"></div>
+        <div class="chart-grid">
+          <div class="chart-card">
+            <h3>Batting Comparison</h3>
+            <canvas id="chartCompBatting"></canvas>
+          </div>
+          <div class="chart-card">
+            <h3>Bowling Comparison</h3>
+            <canvas id="chartCompBowling"></canvas>
+          </div>
+        </div>
+        <div class="chart-grid single">
+          <div class="chart-card tall">
+            <h3>Overall Radar Comparison</h3>
+            <canvas id="chartCompRadar"></canvas>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── TEAMS ──────────────────────────────────────────── -->
+    <section class="section" id="sec-teams">
+      <div class="section-filters">
+        <select id="teamSelect" class="filter-select wide">
+          <option value="">Select a team…</option>
+        </select>
+      </div>
+
+      <div id="teamDetail" class="hidden">
+        <div class="kpi-grid" id="teamKpis"></div>
+        <div class="chart-grid">
+          <div class="chart-card">
+            <h3>Season Performance</h3>
+            <canvas id="chartTeamSeason"></canvas>
+          </div>
+          <div class="chart-card">
+            <h3>Win / Loss</h3>
+            <canvas id="chartTeamWL"></canvas>
+          </div>
+        </div>
+        <div class="chart-grid">
+          <div class="chart-card">
+            <h3>Top Batsmen</h3>
+            <canvas id="chartTeamBat"></canvas>
+          </div>
+          <div class="chart-card">
+            <h3>Top Bowlers</h3>
+            <canvas id="chartTeamBowl"></canvas>
+          </div>
+        </div>
+      </div>
+
+      <!-- Overall team table always visible -->
+      <div class="table-card">
+        <h3>Team Statistics</h3>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Team</th>
+                <th class="num">Matches</th>
+                <th class="num">Wins</th>
+                <th class="num">Losses</th>
+                <th class="num">Win %</th>
+                <th class="num">Runs Scored</th>
+                <th class="num">Wickets</th>
+              </tr>
+            </thead>
+            <tbody id="teamTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── MATCHES ────────────────────────────────────────── -->
+    <section class="section" id="sec-matches">
+      <div class="section-filters">
+        <select id="matchSeasonFilter" class="filter-select"><option value="">All Seasons</option></select>
+        <select id="matchTeamFilter"   class="filter-select"><option value="">All Teams</option></select>
+        <select id="matchResultFilter" class="filter-select">
+          <option value="">All Results</option>
+          <option value="runs">By Runs</option>
+          <option value="wickets">By Wickets</option>
+        </select>
+      </div>
+
+      <div class="chart-grid">
+        <div class="chart-card">
+          <h3>Matches per Season</h3>
+          <canvas id="chartMatchesBySeason"></canvas>
+        </div>
+        <div class="chart-card">
+          <h3>Player of the Match</h3>
+          <canvas id="chartPOM"></canvas>
+        </div>
+      </div>
+
+      <div class="table-card">
+        <h3>Match Log</h3>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Date</th>
+                <th>Season</th>
+                <th>Teams</th>
+                <th>Venue</th>
+                <th>Winner</th>
+                <th class="num">Margin</th>
+                <th>Type</th>
+                <th>PoM</th>
+              </tr>
+            </thead>
+            <tbody id="matchTableBody"></tbody>
+          </table>
+        </div>
+        <div class="pagination" id="matchPagination"></div>
+      </div>
+    </section>
+
+    <!-- ── VENUES ─────────────────────────────────────────── -->
+    <section class="section" id="sec-venues">
+      <div class="section-filters">
+        <select id="venueSelect" class="filter-select wide">
+          <option value="">Select a venue for details…</option>
+        </select>
+      </div>
+
+      <div id="venueDetail" class="hidden">
+        <div class="kpi-grid" id="venueKpis"></div>
+        <div class="chart-grid">
+          <div class="chart-card">
+            <h3>Team Wins at Venue</h3>
+            <canvas id="chartVenueTeamWins"></canvas>
+          </div>
+          <div class="chart-card">
+            <h3>1st vs 2nd Innings Avg</h3>
+            <canvas id="chartVenueInnings"></canvas>
+          </div>
+        </div>
+      </div>
+
+      <div class="chart-grid">
+        <div class="chart-card wide">
+          <h3>Average Score by Venue</h3>
+          <canvas id="chartVenueAvgScore"></canvas>
+        </div>
+      </div>
+
+      <div class="table-card">
+        <h3>Venue Statistics</h3>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Venue</th>
+                <th>City</th>
+                <th>Country</th>
+                <th class="num">Matches</th>
+                <th class="num">Avg 1st Inn</th>
+                <th class="num">Avg 2nd Inn</th>
+                <th class="num">Highest</th>
+                <th class="num">Lowest</th>
+              </tr>
+            </thead>
+            <tbody id="venueTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── SEASONS ────────────────────────────────────────── -->
+    <section class="section" id="sec-seasons">
+      <div class="section-filters">
+        <select id="seasonSelect" class="filter-select wide">
+          <option value="">Select a season…</option>
+        </select>
+      </div>
+
+      <div id="seasonDetail" class="hidden">
+        <div class="kpi-grid" id="seasonKpis"></div>
+        <div class="chart-grid">
+          <div class="chart-card">
+            <h3>Top Batsmen This Season</h3>
+            <canvas id="chartSeasonBat"></canvas>
+          </div>
+          <div class="chart-card">
+            <h3>Top Bowlers This Season</h3>
+            <canvas id="chartSeasonBowl"></canvas>
+          </div>
+        </div>
+      </div>
+
+      <div class="chart-grid">
+        <div class="chart-card wide">
+          <h3>Season-by-Season Overview</h3>
+          <canvas id="chartSeasonOverview"></canvas>
+        </div>
+      </div>
+
+      <div class="table-card">
+        <h3>Season Statistics</h3>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Season</th>
+                <th class="num">Matches</th>
+                <th class="num">Total Runs</th>
+                <th class="num">Total Wickets</th>
+                <th class="num">Avg Score</th>
+                <th>Champion</th>
+                <th>Top Scorer</th>
+                <th>Top Wicket Taker</th>
+              </tr>
+            </thead>
+            <tbody id="seasonTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── INSIGHTS ───────────────────────────────────────── -->
+    <section class="section" id="sec-insights">
+      <div id="insightsList" class="insights-grid"></div>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.2/dist/chart.umd.min.js"></script>
+  <script src="js/filters.js"></script>
+  <script src="js/charts.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

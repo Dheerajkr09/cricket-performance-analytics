@@ -1,0 +1,24 @@
+venue_id,venue_name,city,country,capacity
+V001,Wankhede Stadium,Mumbai,India,33000
+V002,Eden Gardens,Kolkata,India,66000
+V003,M. Chinnaswamy Stadium,Bangalore,India,40000
+V004,Narendra Modi Stadium,Ahmedabad,India,132000
+V005,MA Chidambaram Stadium,Chennai,India,50000
+V006,Rajiv Gandhi International Stadium,Hyderabad,India,55000
+V007,Melbourne Cricket Ground,Melbourne,Australia,100024
+V008,Sydney Cricket Ground,Sydney,Australia,48000
+V009,Adelaide Oval,Adelaide,Australia,53583
+V010,The Gabba,Brisbane,Australia,42000
+V011,Lord's Cricket Ground,London,England,30000
+V012,The Oval,London,England,25500
+V013,Edgbaston,Birmingham,England,25000
+V014,Old Trafford,Manchester,England,26000
+V015,National Stadium,Karachi,Pakistan,34228
+V016,Gaddafi Stadium,Lahore,Pakistan,27000
+V017,Eden Park,Auckland,New Zealand,50000
+V018,Basin Reserve,Wellington,New Zealand,11600
+V019,Newlands Cricket Ground,Cape Town,South Africa,25000
+V020,Kingsmead,Durban,South Africa,25000
+V021,Shere Bangla National Stadium,Dhaka,Bangladesh,26000
+V022,Sabina Park,Kingston,West Indies,15000
+V023,Kensington Oval,Bridgetown,West Indies,28000

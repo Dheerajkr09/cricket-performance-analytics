@@ -1,0 +1,121 @@
+match_id,date,season,team1,team2,venue_id,toss_winner,toss_decision,match_winner,result_type,margin,player_of_match,team1_runs,team1_wickets,team1_overs,team2_runs,team2_wickets,team2_overs
+M001,2019-02-24,2019,India,Australia,V004,India,bat,India,runs,35,Rohit Sharma,312,5,50,277,8,50
+M002,2019-03-02,2019,India,Australia,V006,Australia,field,Australia,wickets,5,Steve Smith,236,10,46.3,237,5,44.1
+M003,2019-03-06,2019,India,Australia,V001,India,bat,India,runs,7,Virat Kohli,286,6,50,279,7,50
+M004,2019-03-08,2019,India,New Zealand,V002,New Zealand,field,India,wickets,4,Rohit Sharma,251,7,49.4,243,7,50
+M005,2019-03-11,2019,India,New Zealand,V005,India,bat,New Zealand,runs,90,Kane Williamson,179,8,41,269,7,50
+M006,2019-03-13,2019,India,New Zealand,V003,India,bat,India,runs,12,Virat Kohli,252,5,50,240,7,50
+M007,2019-04-05,2019,England,West Indies,V011,England,bat,England,runs,24,Jos Buttler,289,6,50,265,9,50
+M008,2019-04-06,2019,Pakistan,Australia,V015,Pakistan,field,Pakistan,wickets,7,Babar Azam,255,10,48.2,259,3,44.5
+M009,2019-04-09,2019,South Africa,Bangladesh,V019,South Africa,bat,South Africa,runs,104,Quinton de Kock,339,5,50,235,9,50
+M010,2019-04-12,2019,West Indies,England,V022,West Indies,bat,West Indies,wickets,6,Andre Russell,218,9,50,219,4,45.3
+M011,2019-05-01,2019,Australia,England,V007,England,field,Australia,wickets,3,Pat Cummins,242,9,50,245,7,47.2
+M012,2019-05-03,2019,India,Pakistan,V004,Pakistan,bat,India,runs,89,Virat Kohli,336,6,50,247,9,50
+M013,2019-05-07,2019,New Zealand,Bangladesh,V017,New Zealand,bat,New Zealand,runs,77,Kane Williamson,308,6,50,231,9,50
+M014,2019-05-10,2019,South Africa,West Indies,V019,South Africa,bat,South Africa,runs,58,David Miller,287,5,50,229,8,50
+M015,2019-05-14,2019,England,Pakistan,V011,Pakistan,field,England,wickets,2,Ben Stokes,257,9,50,261,8,49
+M016,2019-05-18,2019,India,Bangladesh,V002,India,bat,India,runs,28,Rohit Sharma,314,7,50,286,8,50
+M017,2019-06-01,2019,Australia,South Africa,V007,Australia,bat,Australia,runs,10,Glenn Maxwell,304,9,50,294,8,50
+M018,2019-06-05,2019,England,New Zealand,V013,New Zealand,field,England,wickets,4,Jason Roy,305,8,50,309,6,49.2
+M019,2019-06-09,2019,India,West Indies,V004,India,bat,India,runs,125,Virat Kohli,387,5,50,262,9,50
+M020,2019-06-12,2019,Pakistan,Bangladesh,V015,Pakistan,bat,Pakistan,runs,94,Babar Azam,315,8,50,221,7,50
+M021,2019-06-16,2019,Australia,New Zealand,V007,New Zealand,field,Australia,wickets,1,Pat Cummins,243,10,50,244,9,49.5
+M022,2019-06-19,2019,India,South Africa,V004,India,bat,India,runs,72,Rohit Sharma,296,5,50,224,10,43.2
+M023,2019-06-22,2019,England,Bangladesh,V011,England,bat,England,runs,106,Joe Root,386,6,50,280,8,50
+M024,2019-06-25,2019,West Indies,Pakistan,V022,West Indies,bat,Pakistan,runs,7,Shaheen Afridi,183,10,31.1,184,8,50
+M025,2019-07-01,2019,India,England,V004,England,field,England,wickets,8,Jason Roy,306,9,50,309,2,40.1
+M026,2019-07-05,2019,Australia,Pakistan,V007,Australia,bat,Australia,wickets,6,David Warner,298,8,50,299,4,46.3
+M027,2019-07-09,2019,New Zealand,South Africa,V017,South Africa,field,New Zealand,wickets,4,Martin Guptill,241,8,50,245,6,46
+M028,2019-07-12,2019,India,New Zealand,V004,India,bat,India,runs,18,MS Dhoni,221,4,50,203,9,50
+M029,2020-01-14,2020,India,Australia,V001,Australia,field,India,wickets,7,Shubman Gill,258,9,50,261,3,43.2
+M030,2020-01-17,2020,India,Australia,V005,India,bat,Australia,wickets,5,David Warner,302,7,50,305,5,49
+M031,2020-01-19,2020,India,Australia,V003,India,bat,India,runs,13,Virat Kohli,340,8,50,327,7,50
+M032,2020-01-22,2020,England,South Africa,V013,England,bat,South Africa,runs,32,Quinton de Kock,201,8,50,233,8,50
+M033,2020-01-26,2020,Pakistan,Bangladesh,V015,Bangladesh,field,Pakistan,wickets,3,Babar Azam,264,9,50,268,7,49.3
+M034,2020-01-30,2020,West Indies,New Zealand,V022,New Zealand,field,New Zealand,wickets,4,Devon Conway,211,9,50,215,6,47.1
+M035,2020-02-03,2020,Australia,England,V007,England,field,Australia,runs,27,Steve Smith,305,7,50,278,9,50
+M036,2020-02-07,2020,India,South Africa,V004,South Africa,field,India,wickets,6,Rohit Sharma,287,10,50,290,4,47.4
+M037,2020-02-11,2020,Pakistan,New Zealand,V015,Pakistan,bat,Pakistan,runs,20,Fakhar Zaman,331,6,50,311,8,50
+M038,2020-02-14,2020,England,West Indies,V011,West Indies,field,England,runs,14,Ben Stokes,273,8,50,259,7,50
+M039,2020-02-18,2020,Bangladesh,South Africa,V021,Bangladesh,bat,South Africa,wickets,8,Kagiso Rabada,134,10,24.4,135,2,22.3
+M040,2020-02-22,2020,India,England,V002,India,bat,India,runs,66,Rohit Sharma,336,5,50,270,9,50
+M041,2020-02-26,2020,Australia,New Zealand,V007,New Zealand,field,Australia,wickets,5,Glenn Maxwell,261,9,50,265,5,48.2
+M042,2020-03-01,2020,Pakistan,South Africa,V015,Pakistan,bat,Pakistan,runs,28,Mohammad Rizwan,321,6,50,293,8,50
+M043,2020-03-05,2020,India,West Indies,V004,India,bat,India,runs,107,Virat Kohli,375,4,50,268,7,50
+M044,2020-03-08,2020,Bangladesh,England,V021,England,field,England,wickets,7,Jos Buttler,200,10,41.4,202,3,36.5
+M045,2020-03-12,2020,New Zealand,South Africa,V017,South Africa,field,New Zealand,wickets,2,Kane Williamson,263,9,50,268,8,49.4
+M046,2020-03-15,2020,Australia,West Indies,V007,Australia,bat,Australia,runs,37,David Warner,325,6,50,288,8,50
+M047,2020-03-19,2020,India,Pakistan,V004,India,bat,India,wickets,5,Jasprit Bumrah,197,8,50,200,5,44.2
+M048,2020-03-22,2020,England,New Zealand,V011,New Zealand,bat,England,runs,24,Joe Root,284,5,50,260,9,50
+M049,2020-03-26,2020,South Africa,West Indies,V019,South Africa,bat,South Africa,runs,45,Quinton de Kock,287,6,50,242,9,50
+M050,2020-03-29,2020,Bangladesh,Australia,V021,Australia,field,Australia,wickets,6,Pat Cummins,183,10,40.2,184,4,38.3
+M051,2021-01-10,2021,India,England,V002,India,bat,India,runs,66,Rohit Sharma,317,6,50,251,8,50
+M052,2021-01-14,2021,India,England,V005,England,field,England,wickets,6,Jos Buttler,246,9,50,249,4,45.1
+M053,2021-01-17,2021,India,England,V006,India,bat,India,runs,7,Virat Kohli,329,7,50,322,9,50
+M054,2021-01-21,2021,Australia,West Indies,V007,Australia,bat,Australia,runs,133,David Warner,367,5,50,234,9,50
+M055,2021-01-25,2021,Pakistan,Zimbabwe,V015,Pakistan,bat,Pakistan,runs,228,Babar Azam,399,1,50,171,9,50
+M056,2021-01-28,2021,New Zealand,Bangladesh,V017,Bangladesh,field,New Zealand,wickets,5,Kane Williamson,243,8,50,247,5,47
+M057,2021-02-01,2021,South Africa,Pakistan,V019,Pakistan,field,South Africa,wickets,5,Tabraiz Shamsi,257,8,50,261,5,48.1
+M058,2021-02-04,2021,England,India,V013,England,bat,India,runs,6,Jasprit Bumrah,251,10,45.5,257,8,50
+M059,2021-02-08,2021,Australia,New Zealand,V007,Australia,bat,Australia,wickets,3,Mitchell Starc,236,9,50,237,7,48.4
+M060,2021-02-12,2021,West Indies,Bangladesh,V022,West Indies,bat,West Indies,runs,120,Andre Russell,298,6,50,178,9,45.3
+M061,2021-02-16,2021,India,Australia,V004,Australia,field,India,wickets,2,MS Dhoni,287,9,50,292,8,49.5
+M062,2021-02-20,2021,Pakistan,England,V016,England,field,Pakistan,wickets,4,Shaheen Afridi,261,9,50,264,6,47.2
+M063,2021-02-24,2021,South Africa,New Zealand,V019,New Zealand,field,South Africa,runs,41,David Miller,299,4,50,258,7,50
+M064,2021-02-28,2021,Bangladesh,West Indies,V021,Bangladesh,bat,West Indies,wickets,5,Nicholas Pooran,202,9,50,207,5,46.4
+M065,2021-03-04,2021,India,South Africa,V001,South Africa,field,India,wickets,4,Virat Kohli,265,9,50,269,6,48.2
+M066,2021-03-08,2021,Australia,England,V008,Australia,bat,Australia,wickets,8,Pat Cummins,244,9,50,247,2,40.1
+M067,2021-03-12,2021,Pakistan,West Indies,V015,West Indies,field,Pakistan,runs,62,Babar Azam,321,6,50,259,8,50
+M068,2021-03-16,2021,New Zealand,Bangladesh,V018,New Zealand,bat,New Zealand,wickets,7,Martin Guptill,294,7,50,297,3,45.2
+M069,2021-03-20,2021,England,South Africa,V012,South Africa,field,England,wickets,3,Ben Stokes,284,9,50,289,7,49.1
+M070,2021-03-24,2021,India,Pakistan,V004,Pakistan,bat,India,runs,18,Hardik Pandya,340,7,50,322,9,50
+M071,2022-02-06,2022,India,West Indies,V006,India,bat,India,runs,96,Rohit Sharma,374,5,50,278,9,50
+M072,2022-02-09,2022,India,West Indies,V001,West Indies,field,India,wickets,4,Virat Kohli,236,9,50,240,6,48.3
+M073,2022-02-13,2022,India,West Indies,V003,India,bat,India,runs,96,Shubman Gill,265,3,50,169,8,50
+M074,2022-02-17,2022,South Africa,India,V019,India,field,India,wickets,7,Jasprit Bumrah,197,8,50,200,3,37.4
+M075,2022-02-20,2022,South Africa,India,V020,South Africa,bat,South Africa,wickets,7,Quinton de Kock,249,8,50,253,3,45.1
+M076,2022-02-23,2022,South Africa,India,V019,South Africa,bat,India,runs,4,Virat Kohli,283,8,50,279,7,50
+M077,2022-03-02,2022,Pakistan,Australia,V015,Australia,field,Pakistan,runs,16,Babar Azam,348,6,50,332,8,50
+M078,2022-03-05,2022,Pakistan,Australia,V016,Pakistan,bat,Australia,wickets,4,David Warner,341,7,50,342,6,48.4
+M079,2022-03-08,2022,Pakistan,Australia,V015,Pakistan,bat,Pakistan,runs,8,Fakhar Zaman,283,8,50,275,8,50
+M080,2022-03-12,2022,England,West Indies,V011,West Indies,field,England,wickets,3,Jason Roy,272,9,50,275,7,48.5
+M081,2022-03-15,2022,England,West Indies,V012,England,bat,West Indies,wickets,6,Andre Russell,205,9,50,209,4,44.2
+M082,2022-03-18,2022,England,West Indies,V013,West Indies,field,England,runs,54,Ben Stokes,289,7,50,235,9,50
+M083,2022-03-22,2022,New Zealand,South Africa,V017,South Africa,field,New Zealand,wickets,2,Devon Conway,261,9,50,265,8,49.3
+M084,2022-03-25,2022,New Zealand,South Africa,V018,New Zealand,bat,South Africa,runs,22,David Miller,238,8,50,260,7,50
+M085,2022-03-28,2022,New Zealand,South Africa,V017,New Zealand,bat,New Zealand,runs,14,Kane Williamson,264,6,50,250,9,50
+M086,2022-04-01,2022,Bangladesh,Afghanistan,V021,Afghanistan,field,Bangladesh,wickets,4,Shakib Al Hasan,265,8,50,268,6,47.5
+M087,2022-04-04,2022,Bangladesh,Afghanistan,V021,Bangladesh,bat,Bangladesh,wickets,3,Mehidy Hasan,254,8,50,258,7,49.1
+M088,2022-04-07,2022,India,Sri Lanka,V002,Sri Lanka,field,India,runs,67,Rohit Sharma,317,5,50,250,8,50
+M089,2022-04-10,2022,India,Sri Lanka,V005,India,bat,India,runs,4,Virat Kohli,252,7,50,248,8,50
+M090,2022-04-14,2022,India,Sri Lanka,V004,India,bat,India,wickets,6,Jasprit Bumrah,252,8,50,255,4,45
+M091,2023-01-18,2023,India,New Zealand,V001,New Zealand,field,India,wickets,8,Rohit Sharma,300,9,50,302,2,39.5
+M092,2023-01-21,2023,India,New Zealand,V003,India,bat,New Zealand,runs,8,Kane Williamson,241,7,50,249,7,50
+M093,2023-01-24,2023,India,New Zealand,V006,India,bat,India,runs,90,Virat Kohli,385,4,50,295,8,50
+M094,2023-01-28,2023,Australia,South Africa,V007,Australia,bat,Australia,runs,43,Steve Smith,342,5,50,299,8,50
+M095,2023-02-01,2023,Australia,South Africa,V008,South Africa,field,South Africa,wickets,3,Quinton de Kock,269,9,50,273,7,49
+M096,2023-02-05,2023,Australia,South Africa,V009,Australia,bat,Australia,wickets,5,Glenn Maxwell,302,9,50,306,5,48.4
+M097,2023-02-09,2023,Pakistan,New Zealand,V015,Pakistan,bat,Pakistan,runs,26,Babar Azam,281,7,50,255,9,50
+M098,2023-02-12,2023,Pakistan,New Zealand,V016,New Zealand,field,Pakistan,wickets,6,Shadab Khan,247,9,50,252,4,46.3
+M099,2023-02-16,2023,Pakistan,New Zealand,V015,Pakistan,bat,New Zealand,runs,5,Devon Conway,270,8,50,275,7,50
+M100,2023-02-20,2023,England,Bangladesh,V011,England,bat,England,runs,137,Joe Root,377,9,50,240,8,50
+M101,2023-02-23,2023,England,Bangladesh,V012,Bangladesh,field,England,wickets,5,Liam Livingstone,260,9,50,263,5,47.1
+M102,2023-02-27,2023,England,Bangladesh,V013,England,bat,Bangladesh,wickets,5,Shakib Al Hasan,246,9,50,249,5,47.4
+M103,2023-03-03,2023,West Indies,India,V023,India,field,India,wickets,4,Jasprit Bumrah,282,9,50,287,6,48.2
+M104,2023-03-07,2023,West Indies,India,V022,West Indies,bat,West Indies,wickets,2,Nicholas Pooran,288,8,50,291,8,49.5
+M105,2023-03-11,2023,West Indies,India,V023,India,field,India,wickets,6,Virat Kohli,259,9,50,263,4,46
+M106,2023-03-15,2023,South Africa,Pakistan,V019,Pakistan,field,South Africa,wickets,5,Anrich Nortje,258,9,50,263,5,47.2
+M107,2023-03-19,2023,South Africa,Pakistan,V020,South Africa,bat,Pakistan,wickets,4,Fakhar Zaman,266,8,50,269,6,48.4
+M108,2023-03-23,2023,South Africa,Pakistan,V019,Pakistan,field,South Africa,runs,19,Tabraiz Shamsi,258,9,50,239,10,47.5
+M109,2023-03-27,2023,Australia,England,V007,England,field,Australia,wickets,2,Mitchell Starc,274,9,50,277,8,49.4
+M110,2023-03-31,2023,Australia,England,V008,Australia,bat,England,runs,10,Ben Stokes,265,8,50,275,7,50
+M111,2023-04-04,2023,New Zealand,Bangladesh,V017,Bangladesh,field,New Zealand,wickets,5,Trent Boult,254,9,50,258,5,47.1
+M112,2023-04-08,2023,New Zealand,Bangladesh,V018,New Zealand,bat,Bangladesh,wickets,3,Mustafizur Rahman,238,8,50,242,7,49
+M113,2023-04-12,2023,India,Australia,V004,Australia,field,India,runs,99,Shubman Gill,383,4,50,284,9,50
+M114,2023-04-16,2023,India,Australia,V002,India,bat,India,wickets,5,Rohit Sharma,277,9,50,280,5,47.2
+M115,2023-04-20,2023,India,Australia,V001,Australia,field,India,wickets,4,Virat Kohli,282,9,50,285,6,48.3
+M116,2023-05-10,2023,Pakistan,England,V016,England,field,Pakistan,wickets,3,Babar Azam,281,9,50,285,7,49.1
+M117,2023-05-14,2023,Pakistan,England,V015,Pakistan,bat,England,runs,14,Joe Root,342,6,50,328,7,50
+M118,2023-05-18,2023,Pakistan,England,V016,Pakistan,bat,Pakistan,runs,32,Shaheen Afridi,298,6,50,266,9,50
+M119,2023-05-22,2023,West Indies,South Africa,V023,West Indies,bat,West Indies,wickets,4,Andre Russell,264,9,50,267,6,47.5
+M120,2023-05-26,2023,West Indies,South Africa,V022,South Africa,field,South Africa,runs,39,Quinton de Kock,251,8,50,290,7,50

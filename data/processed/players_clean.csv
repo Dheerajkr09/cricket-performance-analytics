@@ -1,0 +1,81 @@
+player_id,player_name,role,country,date_of_birth
+P001,Virat Kohli,Batsman,India,1988-11-05
+P002,Rohit Sharma,Batsman,India,1987-04-30
+P003,MS Dhoni,Wicket-Keeper,India,1981-07-07
+P004,Jasprit Bumrah,Bowler,India,1993-12-06
+P005,Ravindra Jadeja,All-Rounder,India,1988-12-06
+P006,KL Rahul,Wicket-Keeper,India,1992-04-18
+P007,Shubman Gill,Batsman,India,2004-09-08
+P008,Mohammed Shami,Bowler,India,1990-09-03
+P009,Hardik Pandya,All-Rounder,India,1993-10-11
+P010,Yuzvendra Chahal,Bowler,India,1990-07-23
+P011,Kane Williamson,Batsman,New Zealand,1990-08-08
+P012,Ross Taylor,Batsman,New Zealand,1984-03-08
+P013,Trent Boult,Bowler,New Zealand,1989-07-22
+P014,Tim Southee,Bowler,New Zealand,1988-12-11
+P015,Martin Guptill,Batsman,New Zealand,1986-09-30
+P016,Devon Conway,Batsman,New Zealand,1991-07-08
+P017,Mitchell Santner,All-Rounder,New Zealand,1992-02-05
+P018,Daryl Mitchell,All-Rounder,New Zealand,1991-05-20
+P019,Glenn Phillips,All-Rounder,New Zealand,1997-06-06
+P020,Ish Sodhi,Bowler,New Zealand,1992-10-31
+P021,Pat Cummins,Bowler,Australia,1993-05-08
+P022,David Warner,Batsman,Australia,1986-10-27
+P023,Steve Smith,Batsman,Australia,1989-06-02
+P024,Mitchell Starc,Bowler,Australia,1990-01-30
+P025,Glenn Maxwell,All-Rounder,Australia,1988-10-14
+P026,Aaron Finch,Batsman,Australia,1986-11-17
+P027,Marnus Labuschagne,Batsman,Australia,1994-06-22
+P028,Josh Hazlewood,Bowler,Australia,1991-01-08
+P029,Adam Zampa,Bowler,Australia,1992-03-31
+P030,Matthew Wade,Wicket-Keeper,Australia,1987-12-26
+P031,Babar Azam,Batsman,Pakistan,1994-10-15
+P032,Shaheen Afridi,Bowler,Pakistan,2000-04-06
+P033,Mohammad Rizwan,Wicket-Keeper,Pakistan,1992-06-01
+P034,Fakhar Zaman,Batsman,Pakistan,1990-04-10
+P035,Shadab Khan,All-Rounder,Pakistan,1998-10-04
+P036,Haris Rauf,Bowler,Pakistan,1993-08-07
+P037,Imam-ul-Haq,Batsman,Pakistan,1995-12-12
+P038,Usama Mir,Bowler,Pakistan,1995-10-16
+P039,Mohammad Nawaz,All-Rounder,Pakistan,1994-03-21
+P040,Iftikhar Ahmed,All-Rounder,Pakistan,1990-07-20
+P041,Joe Root,Batsman,England,1990-12-30
+P042,Ben Stokes,All-Rounder,England,1991-06-04
+P043,Jofra Archer,Bowler,England,1995-04-01
+P044,Jos Buttler,Wicket-Keeper,England,1990-09-08
+P045,Jason Roy,Batsman,England,1990-07-21
+P046,Dawid Malan,Batsman,England,1987-09-03
+P047,Liam Livingstone,All-Rounder,England,1993-08-04
+P048,Mark Wood,Bowler,England,1990-01-11
+P049,Adil Rashid,Bowler,England,1988-02-17
+P050,Sam Curran,All-Rounder,England,1998-06-03
+P051,Shakib Al Hasan,All-Rounder,Bangladesh,1987-03-24
+P052,Mushfiqur Rahim,Wicket-Keeper,Bangladesh,1987-06-09
+P053,Mustafizur Rahman,Bowler,Bangladesh,1995-09-06
+P054,Tamim Iqbal,Batsman,Bangladesh,1989-03-20
+P055,Mahmudullah,All-Rounder,Bangladesh,1986-02-04
+P056,Liton Das,Wicket-Keeper,Bangladesh,1994-10-13
+P057,Taskin Ahmed,Bowler,Bangladesh,1995-04-03
+P058,Mehidy Hasan,All-Rounder,Bangladesh,1997-10-25
+P059,Shoriful Islam,Bowler,Bangladesh,2001-06-05
+P060,Towhid Hridoy,Batsman,Bangladesh,2000-09-10
+P061,Quinton de Kock,Wicket-Keeper,South Africa,1992-12-17
+P062,Kagiso Rabada,Bowler,South Africa,1995-05-25
+P063,Temba Bavuma,Batsman,South Africa,1990-05-17
+P064,Anrich Nortje,Bowler,South Africa,1993-11-16
+P065,David Miller,Batsman,South Africa,1989-06-10
+P066,Rassie van der Dussen,Batsman,South Africa,1989-07-07
+P067,Aiden Markram,Batsman,South Africa,1994-10-04
+P068,Keshav Maharaj,Bowler,South Africa,1990-02-07
+P069,Tabraiz Shamsi,Bowler,South Africa,1990-02-18
+P070,Heinrich Klaasen,Wicket-Keeper,South Africa,1991-07-30
+P071,Nicholas Pooran,Wicket-Keeper,West Indies,1995-10-02
+P072,Shimron Hetmyer,Batsman,West Indies,1996-12-26
+P073,Jason Holder,All-Rounder,West Indies,1991-11-05
+P074,Andre Russell,All-Rounder,West Indies,1988-04-29
+P075,Kieron Pollard,All-Rounder,West Indies,1987-05-12
+P076,Rovman Powell,Batsman,West Indies,1994-07-10
+P077,Alzarri Joseph,Bowler,West Indies,1996-08-20
+P078,Akeal Hosein,Bowler,West Indies,1993-02-04
+P079,Kyle Mayers,All-Rounder,West Indies,1992-09-08
+P080,Brandon King,Batsman,West Indies,1998-06-01

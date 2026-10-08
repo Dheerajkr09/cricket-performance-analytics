@@ -1,0 +1,22 @@
+venue_id,venue_name,city,country,matches_played,avg_first_innings,avg_second_innings,highest_score,lowest_score
+V001,Wankhede Stadium,Mumbai,India,6,271.2,272.7,302,236
+V002,Eden Gardens,Kolkata,India,6,302.0,263.3,336,243
+V003,M. Chinnaswamy Stadium,Bangalore,India,4,274.5,246.2,340,169
+V004,Narendra Modi Stadium,Ahmedabad,India,13,306.1,264.1,387,197
+V005,MA Chidambaram Stadium,Chennai,India,4,244.8,267.8,305,179
+V006,Rajiv Gandhi International Stadium,Hyderabad,India,4,331.0,283.0,385,236
+V007,Melbourne Cricket Ground,Melbourne,Australia,11,290.6,269.1,367,234
+V008,Sydney Cricket Ground,Sydney,Australia,3,259.3,265.0,275,244
+V009,Adelaide Oval,Adelaide,Australia,1,302.0,306.0,306,302
+V011,Lord's Cricket Ground,London,England,7,305.4,262.9,386,240
+V012,The Oval,London,England,3,249.7,253.7,289,205
+V013,Edgbaston,Birmingham,England,5,258.4,256.6,309,201
+V015,National Stadium,Karachi,Pakistan,12,310.8,270.6,399,171
+V016,Gaddafi Stadium,Lahore,Pakistan,5,285.6,281.8,342,247
+V017,Eden Park,Auckland,New Zealand,7,262.0,252.0,308,231
+V018,Basin Reserve,Wellington,New Zealand,3,256.7,266.3,297,238
+V019,Newlands Cricket Ground,Cape Town,South Africa,9,273.9,245.1,339,197
+V020,Kingsmead,Durban,South Africa,2,257.5,261.0,269,249
+V021,Shere Bangla National Stadium,Dhaka,Bangladesh,6,206.3,209.0,268,134
+V022,Sabina Park,Kingston,West Indies,6,241.5,229.5,298,178
+V023,Kensington Oval,Bridgetown,West Indies,3,268.3,272.3,287,259
