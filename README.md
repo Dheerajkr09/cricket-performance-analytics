@@ -145,7 +145,7 @@ The project uses a **sample/demo** dataset:
 ### Step 1 — Clone the repository
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/Dheerajkr09/cricket-performance-analytics.git
 cd cricket-performance-analytics
 ```
 
@@ -303,7 +303,7 @@ Open from the `notebooks/` directory:
 
 ## Contributors
 
-- **Your Name** — B.Tech Computer Science, 3rd Year
+- **Dheeraj Kumar** — B.Tech Computer Science, 3rd Year
 
 ---
 
